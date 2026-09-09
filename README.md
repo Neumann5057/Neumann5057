@@ -1,7 +1,7 @@
 ### Olá, eu sou Neumann5057! 👋
 
 
-- 🔭 Atualmente à procura de um estágio na área de desenvolvimento 
+- 🔭 Atualmente à procura de uma vaga efetiva na área de programação
 - 🌱 Cursando Análise e Desenvolvimento de Sistemas na Univille 
 - 📫 E-mail para contato: guilherme.e.neumann@gmail.com
 </div>
