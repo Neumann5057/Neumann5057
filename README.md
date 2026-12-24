@@ -1,5 +1,6 @@
 ### Olá, eu sou Neumann5057! 👋
 Profissional de TI | Suporte, Infraestrutura e Desenvolvimento
+
 Python • Redes • Linux • SQL
 
 - 🔭 Atualmente à procura de uma vaga na área de programação
