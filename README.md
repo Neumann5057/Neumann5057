@@ -1,8 +1,9 @@
 ### Olá, eu sou Neumann5057! 👋
-
+Profissional de TI | Suporte, Infraestrutura e Desenvolvimento
+Python • Redes • Linux • SQL
 
 - 🔭 Atualmente à procura de uma vaga na área de programação
-- 🌱 Formado em Análise e Desenvolvimento de Sistemas pela Univille 
+- 🎓 Formado em Análise e Desenvolvimento de Sistemas pela Univille 
 - 📫 E-mail para contato: guilherme.e.neumann@gmail.com
 </div>
 - Possuo nível intermediário nas seguintes línguagens:
