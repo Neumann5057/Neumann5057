@@ -82,12 +82,6 @@ FastAPI, SQLAlchemy e SQLite.
 
 [Conhecer o projeto](https://github.com/Neumann5057/taskflow-api)
 
-## Formação
-
-- Análise e Desenvolvimento de Sistemas — Univille
-- Graduação concluída em dezembro de 2026
-- Colação de grau prevista para março de 2027
-
 ## Contato 
   <a href="https://www.instagram.com/guilherme__neumann" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
   <a href = "https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcRzDshGQgdvpmLHtCjhrWJXZltcdWsGzkBqJWJXDLgdCQWLJpFLTGtQDjqmMQczmpFzdKZdJ"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
