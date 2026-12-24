@@ -1,11 +1,11 @@
 ### Olá, eu sou Neumann5057! 👋
 
 
-- 🔭 Atualmente à procura de uma vaga efetiva na área de programação
-- 🌱 Cursando Análise e Desenvolvimento de Sistemas na Univille 
+- 🔭 Atualmente à procura de uma vaga na área de programação
+- 🌱 Formado em Análise e Desenvolvimento de Sistemas pela Univille 
 - 📫 E-mail para contato: guilherme.e.neumann@gmail.com
 </div>
-- Possuo nível básico nas seguintes línguagens:
+- Possuo nível intermediário nas seguintes línguagens:
   <div style="display: inline_block"><br>
   <img align="center" alt="Gui-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="Gui-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
