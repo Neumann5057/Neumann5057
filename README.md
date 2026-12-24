@@ -16,6 +16,7 @@ Desenvolvimento e dados
 - HTML e CSS
 - SQL e SQLite
 - Git e GitHub
+
 Projetos em destaque
 TaskFlow API — API REST para gerenciamento de tarefas com Python, FastAPI e SQLite.
 
