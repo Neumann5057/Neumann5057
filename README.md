@@ -1,6 +1,10 @@
 ### Olá, eu sou Neumann5057! 👋
 Profissional de TI | Suporte, Infraestrutura e Desenvolvimento
 
+- 🔭 Atualmente à procura de uma vaga na área de programação
+- 🎓 Formado em Análise e Desenvolvimento de Sistemas pela Univille 
+- 📫 E-mail para contato: guilherme.e.neumann@gmail.com
+
 Conhecimentos técnicos
 Infraestrutura e suporte
 - Windows e Linux
@@ -16,10 +20,6 @@ Projetos em destaque
 TaskFlow API — API REST para gerenciamento de tarefas com Python, FastAPI e SQLite.
 
 Projetos de infraestrutura e automação — área a desenvolver no portfólio.
-
-- 🔭 Atualmente à procura de uma vaga na área de programação
-- 🎓 Formado em Análise e Desenvolvimento de Sistemas pela Univille 
-- 📫 E-mail para contato: guilherme.e.neumann@gmail.com
 </div>
 - Possuo nível intermediário nas seguintes línguagens:
   <div style="display: inline_block"><br>
